@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <meta charset="UTF-8">
+    <title>Ex4 - Mostrar Curso</title>
+</head>
+<body>
+
+    <h3>Ex4 - Mostrar Curso</h3>
+
+    <ul id="listaCursos">
+        <li>Banco de dados</li>
+        <li>Redes</li>
+        <li>Sistemas Operarias</li>
+    </ul>
+
+    <button id="btnMostrar">Mostrar primeiro curso</button>
+    <input type="text" id="campoCurso" placeholder="Curso aparecerá aqui">
+    <br><br>
+
+    <button id="btnMostrar">Mostrar segundo curso</button>
+     <input type="text" id="campoCurso" placeholder="Curso aparecerá aqui">
+
+     <br><br>
+
+     <button id="btnMostrar">Mostrar terceiro curso</button>
+      <input type="text" id="campoCurso" placeholder="Curso aparecerá aqui">
+      
+
+    <script>
+        const button = document.getElementById("btnMostrar");
+
+        botao.addEventListener("click", function() {
+            const primeiroCurso = document.querySelector("#listaCursos li").textContent;
+            document.getElementById("campoCurso").value = primeiroCurso;
+        });
+    </script>
+
+
+<script>
+        const botao = document.getElementById("btnMostrar");
+
+        botao.addEventListener("click", function() {
+            const segundo = document.querySelector("#listaCursos li").textContent;
+            document.getElementById("campoCurso").value = segundo;
+        });
+    </script>
+</body>
+</html>
